@@ -1,0 +1,153 @@
+body {
+  font-family: "Poppins", sans-serif;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  /* Ruta a tu imagen PNG */
+  background-image: url("../img/Fondopuntos.png"); 
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover; /* Esto hace que la imagen cubra toda la pantalla */
+}
+
+/* === Encabezado Verde === */
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #6a1717, #6a1717);
+  color: #ffffff;
+  border-bottom-left-radius: 35px;
+  border-bottom-right-radius: 35px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+header p {
+  margin: 8px 0 0;
+  font-size: 1.1rem;
+  color: #e8f5e9;
+}
+
+/* === Botones de Categorías === */
+.category-buttons {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.category-buttons button {
+  background: rgb(255, 255, 255);
+  border: 2px solid #6a1717;
+  color: #6a1717;
+  padding: 10px 22px;
+  margin: 5px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.category-buttons button:hover,
+.category-buttons button.active {
+  background: #6a1717;
+  color: #ffffff;
+  box-shadow: 0 6px 14px rgb(255, 255, 255);
+}
+
+/* === Barra de búsqueda === */
+.search-bar {
+  text-align: center;
+}
+
+#searchInput {
+  width: 80%;
+  max-width: 400px;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: 2px solid #ffffff;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+#searchInput:focus {
+  box-shadow: 0 0 8px #6a1717;
+}
+
+/* === Secciones === */
+.menu-section {
+  margin: 30px auto;
+  width: 90%;
+  background: rgba(255, 255, 255, 0);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.995);
+}
+
+.menu-section h2 {
+  text-align: center;
+  color: #ffffff;
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* === Platos === */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.menu-item {
+  background: rgba(64, 0, 255, 0);
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.menu-item img {
+  width: 100%;
+  border-radius: 15px;
+  height: 160px;
+  object-fit: cover;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(254, 254, 254, 0);
+}
+
+.menu-item h5 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.menu-item p {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.price {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* === Footer === */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #6a1717;
+  color: rgb(255, 255, 255);
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  margin-top: 40px;
+}
